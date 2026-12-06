@@ -66,21 +66,21 @@
       "status": 200,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
+      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-05 22:59:00",
-          "HydraPrice": "13.98257416352484",
-          "HydraAmount": "2659",
-          "HydraPricePrev": "13.433007865340691",
-          "HydraAmountPrev": "635",
-          "HydraUSDWemixRate": "0.10085972764900129",
-          "HydraUSDKLAYRate": "0.0",
-          "HydraUSDWemixRatePrev": "0.10442120806332975",
-          "USDHydraRate": "1.4102786219650774",
-          "HydraPriceWemix": "13.9825741635248395",
-          "HydraPriceKlay": "0.0",
-          "USDHydraRatePrev": "1.4026909092230853"
+          "CreatedDT": "2026-12-06 03:52:00",
+          "DracoPrice": "0.64896567297593044",
+          "DracoAmount": "1940",
+          "DracoPricePrev": "0.63439458289303652",
+          "DracoAmountPrev": "89",
+          "USDWemixRate": "0.10059673738083404",
+          "USDKLAYRate": "0.0",
+          "USDWemixRatePrev": "0.1004490765133858",
+          "USDDracoRate": "0.0652838293735359",
+          "DracoPriceWemix": "0.6489656729759304",
+          "DracoPriceKlay": "0.0",
+          "USDDracoRatePrev": "0.0637243499967001"
         }
       }
     },
@@ -88,21 +88,21 @@
       "status": 200,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
+      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-05 22:59:00",
-          "DracoPrice": "0.64727350445291765",
-          "DracoAmount": "1984",
-          "DracoPricePrev": "0.61999504000187822",
-          "DracoAmountPrev": "61",
-          "USDWemixRate": "0.10085972764900129",
-          "USDKLAYRate": "0.0",
-          "USDWemixRatePrev": "0.10442120806332975",
-          "USDDracoRate": "0.0652838293735359",
-          "DracoPriceWemix": "0.6472735044529176",
-          "DracoPriceKlay": "0.0",
-          "USDDracoRatePrev": "0.0647406310702686"
+          "CreatedDT": "2026-12-06 03:52:00",
+          "HydraPrice": "14.009435302676188",
+          "HydraAmount": "2592",
+          "HydraPricePrev": "13.704360279257381",
+          "HydraAmountPrev": "724",
+          "HydraUSDWemixRate": "0.10059673738083404",
+          "HydraUSDKLAYRate": "0.0",
+          "HydraUSDWemixRatePrev": "0.1004490765133858",
+          "USDHydraRate": "1.4093034839971017",
+          "HydraPriceWemix": "14.0094353026761880",
+          "HydraPriceKlay": "0.0",
+          "USDHydraRatePrev": "1.3765903342581298"
         }
       }
     },
@@ -135,6 +135,16 @@
           "contractAddress": "0x1dbf9b33e59972ed753cae1423f4f23deec70cc9",
           "equipItem": []
         }
+      }
+    },
+    {
+      "status": 200,
+      "type": "xhr",
+      "content_type": "application/json",
+      "url": "https://webapi.mir4global.com/nft/character/inven?transportID=356191&languageCode=en",
+      "response": {
+        "code": 200,
+        "data": []
       }
     },
     {
@@ -184,16 +194,6 @@
           ],
           "avg": 1804
         }
-      }
-    },
-    {
-      "status": 200,
-      "type": "xhr",
-      "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/nft/character/inven?transportID=356191&languageCode=en",
-      "response": {
-        "code": 200,
-        "data": []
       }
     }
   ]

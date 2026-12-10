@@ -69,18 +69,18 @@
       "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-09 16:14:00",
-          "HydraPrice": "14.096248193022737",
-          "HydraAmount": "376",
-          "HydraPricePrev": "13.979688530756814",
-          "HydraAmountPrev": "1264",
-          "HydraUSDWemixRate": "0.10127273003057703",
+          "CreatedDT": "2026-12-10 06:40:00",
+          "HydraPrice": "14.379840638909192",
+          "HydraAmount": "3666",
+          "HydraPricePrev": "14.198462193771036",
+          "HydraAmountPrev": "1373",
+          "HydraUSDWemixRate": "0.10084318705994462",
           "HydraUSDKLAYRate": "0.0",
-          "HydraUSDWemixRatePrev": "0.10246459479317023",
-          "USDHydraRate": "1.4275655376960010",
-          "HydraPriceWemix": "14.0962481930227366",
+          "HydraUSDWemixRatePrev": "0.10118206011145824",
+          "USDHydraRate": "1.4501089594417131",
+          "HydraPriceWemix": "14.3798406389091920",
           "HydraPriceKlay": "0.0",
-          "USDHydraRatePrev": "1.4324231206387261"
+          "USDHydraRatePrev": "1.4366296551804081"
         }
       }
     },
@@ -91,18 +91,18 @@
       "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-09 16:14:00",
-          "DracoPrice": "0.64501182946396574",
-          "DracoAmount": "5",
-          "DracoPricePrev": "0.63943385164901023",
-          "DracoAmountPrev": "279",
-          "USDWemixRate": "0.10127273003057703",
+          "CreatedDT": "2026-12-10 06:40:00",
+          "DracoPrice": "0.64774514712888998",
+          "DracoAmount": "12",
+          "DracoPricePrev": "0.63939868201679928",
+          "DracoAmountPrev": "5",
+          "USDWemixRate": "0.10084318705994462",
           "USDKLAYRate": "0.0",
-          "USDWemixRatePrev": "0.10246459479317023",
-          "USDDracoRate": "0.0653221088718328",
-          "DracoPriceWemix": "0.6450118294639657",
+          "USDWemixRatePrev": "0.10118206011145824",
+          "USDDracoRate": "0.0653206850390900",
+          "DracoPriceWemix": "0.6477451471288900",
           "DracoPriceKlay": "0.0",
-          "USDDracoRatePrev": "0.0655193305062520"
+          "USDDracoRatePrev": "0.0646956758790110"
         }
       }
     },

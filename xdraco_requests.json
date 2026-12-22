@@ -18,7 +18,7 @@
       "status": 200,
       "type": "xhr",
       "content_type": "text/html",
-      "url": "https://file.mir4global.com/live_global/maintenance/date.json?_=1797954110256",
+      "url": "https://file.mir4global.com/live_global/maintenance/date.json?_=1797974337382",
       "response": {
         "sdate": "December 22 2026 07:00",
         "edate": "December 22 2026 10:00"
@@ -28,7 +28,7 @@
       "status": 302,
       "type": "xhr",
       "content_type": "text/html",
-      "url": "https://webapi.mir4global.com/ismaintenance?_=1797954110255"
+      "url": "https://webapi.mir4global.com/ismaintenance?_=1797974337381"
     },
     {
       "status": 200,

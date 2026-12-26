@@ -72,34 +72,34 @@
       }
     },
     {
-      "status": 200,
-      "type": "xhr",
-      "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
-      "response": {
-        "data": {
-          "CreatedDT": "2026-12-26 17:57:00",
-          "HydraPrice": "6.1886110483390109",
-          "HydraAmount": "209",
-          "HydraPricePrev": "6.5011919873243134",
-          "HydraAmountPrev": "318",
-          "HydraUSDWemixRate": "0.15235736650072107",
-          "HydraUSDKLAYRate": "0.0",
-          "HydraUSDWemixRatePrev": "0.14654894071317018",
-          "USDHydraRate": "0.9428804816221983",
-          "HydraPriceWemix": "6.1886110483390109",
-          "HydraPriceKlay": "0.0",
-          "USDHydraRatePrev": "0.9527427991153278"
-        }
-      }
-    },
-    {
       "status": 500,
       "type": "xhr",
       "content_type": "application/json",
       "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
         "message": "Slim Application Error"
+      }
+    },
+    {
+      "status": 200,
+      "type": "xhr",
+      "content_type": "application/json",
+      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
+      "response": {
+        "data": {
+          "CreatedDT": "2026-12-26 21:39:00",
+          "HydraPrice": "6.2592557354516147",
+          "HydraAmount": "293",
+          "HydraPricePrev": "6.4118005692613957",
+          "HydraAmountPrev": "372",
+          "HydraUSDWemixRate": "0.15068688755943077",
+          "HydraUSDKLAYRate": "0.0",
+          "HydraUSDWemixRatePrev": "0.14654894071317018",
+          "USDHydraRate": "0.9431877652137196",
+          "HydraPriceWemix": "6.2592557354516147",
+          "HydraPriceKlay": "0.0",
+          "USDHydraRatePrev": "0.9396425814893591"
+        }
       }
     }
   ]

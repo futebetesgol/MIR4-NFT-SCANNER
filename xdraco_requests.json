@@ -66,7 +66,7 @@
       "status": 500,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/nft/character/summary?seq=2330341&languageCode=en",
+      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
         "message": "Slim Application Error"
       }
@@ -75,7 +75,7 @@
       "status": 500,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
+      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "message": "Slim Application Error"
       }
@@ -84,22 +84,50 @@
       "status": 200,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
+      "url": "https://webapi.mir4global.com/nft/character/summary?seq=2330341&languageCode=en",
       "response": {
+        "code": 200,
         "data": {
-          "CreatedDT": "2026-12-26 21:39:00",
-          "HydraPrice": "6.2592557354516147",
-          "HydraAmount": "293",
-          "HydraPricePrev": "6.4118005692613957",
-          "HydraAmountPrev": "372",
-          "HydraUSDWemixRate": "0.15068688755943077",
-          "HydraUSDKLAYRate": "0.0",
-          "HydraUSDWemixRatePrev": "0.14654894071317018",
-          "USDHydraRate": "0.9431877652137196",
-          "HydraPriceWemix": "6.2592557354516147",
-          "HydraPriceKlay": "0.0",
-          "USDHydraRatePrev": "0.9396425814893591"
+          "character": {
+            "name": "TRADEitmsPVP",
+            "worldName": "ASIA334",
+            "transportID": "356191",
+            "class": "4",
+            "level": "156",
+            "powerScore": "440466",
+            "isNew": "1",
+            "MirageScore": 0,
+            "MiraX": 0,
+            "Reinforce": 0
+          },
+          "mintedTS": 1710758074,
+          "sealedTS": 1710758074,
+          "nftID": "92045",
+          "blockChain": "WEMIX",
+          "price": 2399,
+          "tradeType": 2,
+          "contractAddress": "0x1dbf9b33e59972ed753cae1423f4f23deec70cc9",
+          "equipItem": []
         }
+      }
+    },
+    {
+      "status": 500,
+      "type": "xhr",
+      "content_type": "application/json",
+      "url": "https://webapi.mir4global.com/nft/character/tradehistory?tokenID=92045&languageCode=en",
+      "response": {
+        "message": "Slim Application Error"
+      }
+    },
+    {
+      "status": 200,
+      "type": "xhr",
+      "content_type": "application/json",
+      "url": "https://webapi.mir4global.com/nft/character/inven?transportID=356191&languageCode=en",
+      "response": {
+        "code": 200,
+        "data": []
       }
     }
   ]

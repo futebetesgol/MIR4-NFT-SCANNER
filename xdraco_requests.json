@@ -72,34 +72,34 @@
       }
     },
     {
-      "status": 200,
-      "type": "xhr",
-      "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
-      "response": {
-        "data": {
-          "CreatedDT": "2026-12-27 08:30:00",
-          "DracoPrice": "0.42183791803165493",
-          "DracoAmount": "30",
-          "DracoPricePrev": "0.42380628651084229",
-          "DracoAmountPrev": "182",
-          "USDWemixRate": "0.15027269705069932",
-          "USDKLAYRate": "0.0",
-          "USDWemixRatePrev": "0.15086006558781231",
-          "USDDracoRate": "0.0633907216608686",
-          "DracoPriceWemix": "0.4218379180316549",
-          "DracoPriceKlay": "0.0",
-          "USDDracoRatePrev": "0.0639354441795528"
-        }
-      }
-    },
-    {
       "status": 500,
       "type": "xhr",
       "content_type": "application/json",
       "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "message": "Slim Application Error"
+      }
+    },
+    {
+      "status": 200,
+      "type": "xhr",
+      "content_type": "application/json",
+      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
+      "response": {
+        "data": {
+          "CreatedDT": "2026-12-27 15:57:00",
+          "DracoPrice": "0.42303447474612399",
+          "DracoAmount": "23",
+          "DracoPricePrev": "0.42884847731579212",
+          "DracoAmountPrev": "198",
+          "USDWemixRate": "0.14984533300125558",
+          "USDKLAYRate": "0.0",
+          "USDWemixRatePrev": "0.15086006558781231",
+          "USDDracoRate": "0.0633897417393442",
+          "DracoPriceWemix": "0.4230344747461240",
+          "DracoPriceKlay": "0.0",
+          "USDDracoRatePrev": "0.0646961094150938"
+        }
       }
     }
   ]

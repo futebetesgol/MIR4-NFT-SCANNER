@@ -63,84 +63,56 @@
       ]
     },
     {
+      "status": 500,
+      "type": "xhr",
+      "content_type": "application/json",
+      "url": "https://webapi.mir4global.com/nft/character/summary?seq=2330341&languageCode=en",
+      "response": {
+        "message": "Slim Application Error"
+      }
+    },
+    {
       "status": 200,
       "type": "xhr",
       "content_type": "application/json",
       "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-28 07:53:00",
-          "HydraPrice": "6.4559080347768116",
-          "HydraAmount": "1569",
-          "HydraPricePrev": "6.3164278783267411",
-          "HydraAmountPrev": "332",
-          "HydraUSDWemixRate": "0.1461044047007784",
+          "CreatedDT": "2026-12-28 18:48:00",
+          "HydraPrice": "6.662664413696711",
+          "HydraAmount": "498",
+          "HydraPricePrev": "6.3243053328597592",
+          "HydraAmountPrev": "1344",
+          "HydraUSDWemixRate": "0.1412959961787966",
           "HydraUSDKLAYRate": "0.0",
           "HydraUSDWemixRatePrev": "0.1491888812120325",
-          "USDHydraRate": "0.9432366002240382",
-          "HydraPriceWemix": "6.4559080347768116",
+          "USDHydraRate": "0.9414078055382945",
+          "HydraPriceWemix": "6.6626644136967110",
           "HydraPriceKlay": "0.0",
-          "USDHydraRatePrev": "0.9423408084240587"
+          "USDHydraRatePrev": "0.9435160370526382"
         }
       }
     },
     {
-      "status": 500,
+      "status": 200,
       "type": "xhr",
       "content_type": "application/json",
       "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
-        "message": "Slim Application Error"
-      }
-    },
-    {
-      "status": 200,
-      "type": "xhr",
-      "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/nft/character/summary?seq=2330341&languageCode=en",
-      "response": {
-        "code": 200,
         "data": {
-          "character": {
-            "name": "TRADEitmsPVP",
-            "worldName": "ASIA334",
-            "transportID": "356191",
-            "class": "4",
-            "level": "156",
-            "powerScore": "440466",
-            "isNew": "1",
-            "MirageScore": 0,
-            "MiraX": 0,
-            "Reinforce": 0
-          },
-          "mintedTS": 1710758074,
-          "sealedTS": 1710758074,
-          "nftID": "92045",
-          "blockChain": "WEMIX",
-          "price": 2399,
-          "tradeType": 2,
-          "contractAddress": "0x1dbf9b33e59972ed753cae1423f4f23deec70cc9",
-          "equipItem": []
+          "CreatedDT": "2026-12-28 18:48:00",
+          "DracoPrice": "0.44810275248533338",
+          "DracoAmount": "700",
+          "DracoPricePrev": "0.42351940407132632",
+          "DracoAmountPrev": "23",
+          "USDWemixRate": "0.1412959961787966",
+          "USDKLAYRate": "0.0",
+          "USDWemixRatePrev": "0.1491888812120325",
+          "USDDracoRate": "0.0633151248028759",
+          "DracoPriceWemix": "0.4481027524853334",
+          "DracoPriceKlay": "0.0",
+          "USDDracoRatePrev": "0.0631843860649879"
         }
-      }
-    },
-    {
-      "status": 500,
-      "type": "xhr",
-      "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/nft/character/tradehistory?tokenID=92045&languageCode=en",
-      "response": {
-        "message": "Slim Application Error"
-      }
-    },
-    {
-      "status": 200,
-      "type": "xhr",
-      "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/nft/character/inven?transportID=356191&languageCode=en",
-      "response": {
-        "code": 200,
-        "data": []
       }
     }
   ]

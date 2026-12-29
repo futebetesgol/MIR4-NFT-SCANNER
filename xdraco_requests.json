@@ -75,18 +75,31 @@
       "status": 500,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
+      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "message": "Slim Application Error"
       }
     },
     {
-      "status": 500,
+      "status": 200,
       "type": "xhr",
       "content_type": "application/json",
-      "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
+      "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
-        "message": "Slim Application Error"
+        "data": {
+          "CreatedDT": "2026-12-29 18:39:00",
+          "DracoPrice": "0.43213100704647345",
+          "DracoAmount": "2512",
+          "DracoPricePrev": "0.44750187724711732",
+          "DracoAmountPrev": "700",
+          "USDWemixRate": "0.14713334612240983",
+          "USDKLAYRate": "0.0",
+          "USDWemixRatePrev": "0.14107601352815194",
+          "USDDracoRate": "0.0635808810299943",
+          "DracoPriceWemix": "0.4321310070464734",
+          "DracoPriceKlay": "0.0",
+          "USDDracoRatePrev": "0.0631317808883877"
+        }
       }
     }
   ]

@@ -69,18 +69,18 @@
       "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-30 07:45:00",
-          "DracoPrice": "0.44567707266078493",
-          "DracoAmount": "8548",
-          "DracoPricePrev": "0.42581729511643035",
-          "DracoAmountPrev": "800",
-          "USDWemixRate": "0.14266306090331027",
+          "CreatedDT": "2026-12-30 15:55:00",
+          "DracoPrice": "0.49408224499262698",
+          "DracoAmount": "8451",
+          "DracoPricePrev": "0.4369531438191967",
+          "DracoAmountPrev": "2512",
+          "USDWemixRate": "0.12817552369648344",
           "USDKLAYRate": "0.0",
           "USDWemixRatePrev": "0.14586089355731843",
-          "USDDracoRate": "0.0635816553602146",
-          "DracoPriceWemix": "0.4456770726607849",
+          "USDDracoRate": "0.0633292505010642",
+          "DracoPriceWemix": "0.4940822449926270",
           "DracoPriceKlay": "0.0",
-          "USDDracoRatePrev": "0.0621100911578429"
+          "USDDracoRatePrev": "0.0637343760001475"
         }
       }
     },
@@ -91,18 +91,18 @@
       "url": "https://webapi.mir4global.com/wallet/prices/hydra/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-30 07:45:00",
-          "HydraPrice": "6.565673147962575",
-          "HydraAmount": "2375",
-          "HydraPricePrev": "6.2873999470311368",
-          "HydraAmountPrev": "1282",
-          "HydraUSDWemixRate": "0.14266306090331027",
+          "CreatedDT": "2026-12-30 15:55:00",
+          "HydraPrice": "7.3397991639809437",
+          "HydraAmount": "1870",
+          "HydraPricePrev": "6.4518261818198761",
+          "HydraAmountPrev": "2321",
+          "HydraUSDWemixRate": "0.12817552369648344",
           "HydraUSDKLAYRate": "0.0",
           "HydraUSDWemixRatePrev": "0.14586089355731843",
-          "USDHydraRate": "0.9366790281790137",
-          "HydraPriceWemix": "6.5656731479625750",
+          "USDHydraRate": "0.9407826016702688",
+          "HydraPriceWemix": "7.3397991639809437",
           "HydraPriceKlay": "0.0",
-          "USDHydraRatePrev": "0.9170857744261982"
+          "USDHydraRatePrev": "0.9410691319567491"
         }
       }
     },

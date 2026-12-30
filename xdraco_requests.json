@@ -87,18 +87,18 @@
       "url": "https://webapi.mir4global.com/wallet/prices/draco/lastest",
       "response": {
         "data": {
-          "CreatedDT": "2026-12-29 18:39:00",
-          "DracoPrice": "0.43213100704647345",
-          "DracoAmount": "2512",
-          "DracoPricePrev": "0.44750187724711732",
-          "DracoAmountPrev": "700",
-          "USDWemixRate": "0.14713334612240983",
+          "CreatedDT": "2026-12-30 00:17:00",
+          "DracoPrice": "0.43360720676376513",
+          "DracoAmount": "2485",
+          "DracoPricePrev": "0.45033873356884868",
+          "DracoAmountPrev": "726",
+          "USDWemixRate": "0.14663243608087445",
           "USDKLAYRate": "0.0",
-          "USDWemixRatePrev": "0.14107601352815194",
+          "USDWemixRatePrev": "0.14586089355731843",
           "USDDracoRate": "0.0635808810299943",
-          "DracoPriceWemix": "0.4321310070464734",
+          "DracoPriceWemix": "0.4336072067637651",
           "DracoPriceKlay": "0.0",
-          "USDDracoRatePrev": "0.0631317808883877"
+          "USDDracoRatePrev": "0.0656868100818234"
         }
       }
     }
